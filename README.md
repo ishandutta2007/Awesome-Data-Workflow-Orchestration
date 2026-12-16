@@ -1,8 +1,15 @@
-# Awesome-Data-Workflow-Orchestration
+![Awesome Data Workflow Orchestration Banner](assets/banner.svg)
 
-## Top Data Workflow Orchestration Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/>
+  <img src="https://img.shields.io/badge/Updated-December%202026-blue.svg?style=flat-square" alt="Last Updated"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Data Workflow Orchestration
 
+## 🌐 Top Data Workflow Orchestration Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 
@@ -10,37 +17,29 @@
 
 **Last updated: December 2026**
 
-
-
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Data Workflow Orchestration**. These tools schedule, coordinate, retry, and monitor multi-step data engineering, analytics, and machine learning pipelines—managing task dependencies, backfills, sensor triggers, data-asset lineage, and dynamic compute provisioning across hybrid clouds and Kubernetes.
 
+---
 
+## 📑 Table of Contents
 
-**Examples** include Databricks Workflows (Lakeflow Jobs), Astronomer (Managed Airflow), Dagster+ (Dagster Cloud), Prefect Cloud, dbt Cloud, Mage Pro, Kestra Cloud, Temporal Cloud, Shipyard, and Matillion (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for Pythonic & asset-centric data orchestrators (`Apache Airflow`, `Dagster`, `Prefect`, `Mage`), declarative & event-driven YAML orchestrators (`Kestra`, `Argo Workflows`, `Windmill`, `n8n`), durable & ML-focused workflow engines (`Temporal`, `Flyte`, `Metaflow`, `Kubeflow Pipelines`), and classic enterprise & Hadoop/JVM schedulers (`Luigi`, `Apache DolphinScheduler`, `Rundeck`, `Apache Oozie`) — ideal for data engineers, analytics engineers, and platform teams building sovereign orchestration stacks.
+The global workflow and data orchestration market is estimated at **$14B–$22B in 2026** (growing at a **20%–35% CAGR**), propelled by cloud data warehouse adoption, real-time analytics, and AI/ML pipeline automation. The sector is **hybrid in structure**: **moderately fragmented at the developer and open-source layer** (with specialized tools like Airflow, Dagster, Prefect, Kestra, and Temporal competing on developer ergonomics), while **increasingly concentrated at the enterprise platform layer** as hyperscalers and unified data/AI giants (such as Databricks Lakeflow) bundle native orchestration into broader data intelligence suites.
 
+---
 
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,154 +54,117 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Kestra Cloud](https://kestra.io)** | Managed edition of the declarative YAML orchestrator uniting event-driven triggers, hundreds of data/cloud plugins, and multi-tenant enterprise governance. | Usage-based (task runs & compute time; custom quote) | 14-day free trial for Kestra Cloud (OSS Kestra Core is free to self-host) | $36M total funding raised (valuation & ARR undisclosed) |
 | **[Shipyard](https://shipyardapp.com)** | Low-code cloud data orchestration platform linking Fivetran, dbt, Snowflake, Slack, and custom Python/Bash scripts into automated multi-vendor data workflows. | Starts at ~$300/mo (tiered flat-rate) | 30-day free trial (no credit card required) | ~$1.3M est. valuation / ~$144K est. ARR |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
-
-
-- **[Apache Airflow](https://github.com)**  
-
-  The industry-standard open-source platform to programmatically author, schedule, and monitor complex data engineering and ML pipelines as Python DAGs with 1,000+ provider integrations.
-
-
-
-- **[Dagster](https://github.com)**  
-
-  Modern asset-oriented data orchestrator built for data and ML engineering, modeling tables, reports, and models as software-defined assets with built-in lineage, partitioning, and testing.
-
-
-
-- **[Prefect](https://github.com)**  
-
-  Pythonic workflow orchestration engine turning standard Python functions into observable, resilient data pipelines with dynamic task mapping, caching, and event triggers.
-
-
-
-- **[Kestra](https://github.com)**  
-
-  Language-agnostic, event-driven declarative YAML workflow orchestrator boasting hundreds of built-in plugins for databases, dbt, Airbyte, Spark, Docker, and Python/R scripts.
-
-
-
-- **[Temporal](https://github.com)**  
-
-  Open-source durable execution engine persisting complete workflow state across crashes, network partitions, and long-running retries using native Go, Python, TypeScript, and Java SDKs.
-
-
-
-- **[Mage (`mage-ai`)](https://github.com)**  
-
-  Open-source hybrid notebook and data pipeline tool allowing engineers to build, test, and schedule modular Python, SQL, and R blocks with real-time data previews.
-
-
-
-- **[Argo Workflows](https://github.com)**  
-
-  CNCF-graduated container-native workflow engine for Kubernetes orchestrating parallel DAGs and step-based data/ML pipelines where every step runs in an isolated container.
-
-
-
-- **[Flyte (Union.ai)](https://github.com)**  
-
-  Scalable, Kubernetes-native workflow and ML orchestration platform featuring strongly typed Python tasks, isolated container execution, memoization caching, and data lineage.
-
-
-
-- **[Windmill](https://github.com)**  
-
-  High-performance open-source developer platform and workflow engine turning Python, TypeScript, Go, Bash, and SQL scripts into scheduled DAGs, webhook flows, and internal UIs.
-
-
-
-- **[Apache DolphinScheduler](https://github.com)**  
-
-  Distributed, decentralized open-source workflow scheduler featuring a drag-and-drop visual DAG designer, multi-tenant resource management, and native Spark/Flink/Hive/SQL tasks.
-
-
-
-- **[Metaflow (Netflix)](https://github.com)**  
-
-  Human-centric data science and ML orchestration framework simplifying local-to-cloud execution, automatic artifact versioning, and elastic GPU/CPU scaling.
-
-
-
-- **[Kubeflow Pipelines](https://github.com)**  
-
-  Kubernetes-native platform for building, deploying, and tracking portable, scalable end-to-end machine learning and data preparation DAGs.
-
-
-
-- **[Luigi (Spotify)](https://github.com)**  
-
-  Classic, battle-tested Python package built by Spotify for stitching together long-running batch pipelines, Hadoop/Spark jobs, and atomic file-target dependency resolution.
-
-
-
-- **[n8n](https://github.com)**  
-
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Extensible workflow automation platform featuring 400+ pre-built SaaS and database nodes for event-driven webhooks, API orchestration, and operational data workflows.
 
+- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
+  The industry-standard open-source platform to programmatically author, schedule, and monitor complex data engineering and ML pipelines as Python DAGs with 1,000+ provider integrations.
 
+- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+  Language-agnostic, event-driven declarative YAML workflow orchestrator boasting hundreds of built-in plugins for databases, dbt, Airbyte, Spark, Docker, and Python/R scripts.
 
-- **[Rundeck](https://github.com)**  
+- **[Temporal](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+  Open-source durable execution engine persisting complete workflow state across crashes, network partitions, and long-running retries using native Go, Python, TypeScript, and Java SDKs.
 
+- **[Prefect](https://github.com/PrefectHQ/prefect)** [![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
+  Pythonic workflow orchestration engine turning standard Python functions into observable, resilient data pipelines with dynamic task mapping, caching, and event triggers.
+
+- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+  High-performance open-source developer platform and workflow engine turning Python, TypeScript, Go, Bash, and SQL scripts into scheduled DAGs, webhook flows, and internal UIs.
+
+- **[Luigi (Spotify)](https://github.com/spotify/luigi)** [![GitHub stars](https://img.shields.io/github/stars/spotify/luigi?style=social&color=white)](https://github.com/spotify/luigi/stargazers)  
+  Classic, battle-tested Python package built by Spotify for stitching together long-running batch pipelines, Hadoop/Spark jobs, and atomic file-target dependency resolution.
+
+- **[Argo Workflows](https://github.com/argoproj/argo-workflows)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers)  
+  CNCF-graduated container-native workflow engine for Kubernetes orchestrating parallel DAGs and step-based data/ML pipelines where every step runs in an isolated container.
+
+- **[Dagster](https://github.com/dagster-io/dagster)** [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+  Modern asset-oriented data orchestrator built for data and ML engineering, modeling tables, reports, and models as software-defined assets with built-in lineage, partitioning, and testing.
+
+- **[Apache DolphinScheduler](https://github.com/apache/dolphinscheduler)** [![GitHub stars](https://img.shields.io/github/stars/apache/dolphinscheduler?style=social&color=white)](https://github.com/apache/dolphinscheduler/stargazers)  
+  Distributed, decentralized open-source workflow scheduler featuring a drag-and-drop visual DAG designer, multi-tenant resource management, and native Spark/Flink/Hive/SQL tasks.
+
+- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+  SQL-first transformation orchestrator resolving model dependency DAGs, incremental materializations, and automated data tests inside analytical warehouses.
+
+- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
+  Python framework for creating reproducible, maintainable, and modular data science and data engineering pipelines with built-in data catalog abstractions.
+
+- **[Metaflow (Netflix)](https://github.com/Netflix/metaflow)** [![GitHub stars](https://img.shields.io/github/stars/Netflix/metaflow?style=social&color=white)](https://github.com/Netflix/metaflow/stargazers)  
+  Human-centric data science and ML orchestration framework simplifying local-to-cloud execution, automatic artifact versioning, and elastic GPU/CPU scaling.
+
+- **[Apache SeaTunnel](https://github.com/apache/seatunnel)** [![GitHub stars](https://img.shields.io/github/stars/apache/seatunnel?style=social&color=white)](https://github.com/apache/seatunnel/stargazers)  
+  Distributed, high-performance data integration and orchestration platform supporting batch and streaming synchronization across 100+ connectors.
+
+- **[Mage (`mage-ai`)](https://github.com/mage-ai/mage-ai)** [![GitHub stars](https://img.shields.io/github/stars/mage-ai/mage-ai?style=social&color=white)](https://github.com/mage-ai/mage-ai/stargazers)  
+  Open-source hybrid notebook and data pipeline tool allowing engineers to build, test, and schedule modular Python, SQL, and R blocks with real-time data previews.
+
+- **[Hatchet](https://github.com/hatchet-dev/hatchet)** [![GitHub stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social&color=white)](https://github.com/hatchet-dev/hatchet/stargazers)  
+  Distributed, fault-tolerant task queue and workflow engine designed for high-throughput, low-latency background data and AI workloads.
+
+- **[Rundeck](https://github.com/rundeck/rundeck)** [![GitHub stars](https://img.shields.io/github/stars/rundeck/rundeck?style=social&color=white)](https://github.com/rundeck/rundeck/stargazers)  
   Open-source runbook automation and job scheduling platform providing self-service operational workflows, RBAC, and scheduled batch execution across hybrid nodes.
 
+- **[ZenML](https://github.com/zenml-io/zenml)** [![GitHub stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
+  Extensible MLOps framework for building portable, production-ready ML and data pipelines that run seamlessly on Airflow, Kubeflow, or Kubernetes.
 
+- **[Dagu](https://github.com/dagu-org/dagu)** [![GitHub stars](https://img.shields.io/github/stars/dagu-org/dagu?style=social&color=white)](https://github.com/dagu-org/dagu/stargazers)  
+  Lightweight, zero-dependency, single-binary cron & DAG workflow engine with a built-in web UI and declarative YAML pipeline definitions.
 
-- **[DBT Core (`dbt-labs/dbt-core`)](https://github.com)** & **[SQLMesh](https://github.com)**  
+- **[Kubeflow Pipelines](https://github.com/kubeflow/pipelines)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/pipelines?style=social&color=white)](https://github.com/kubeflow/pipelines/stargazers)  
+  Kubernetes-native platform for building, deploying, and tracking portable, scalable end-to-end machine learning and data preparation DAGs.
 
-  SQL-first transformation orchestrators resolving model dependency DAGs, incremental materializations, and automated data tests inside analytical warehouses.
+- **[SQLMesh](https://github.com/TobikoData/sqlmesh)** [![GitHub stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
+  Next-generation SQL transformation and data pipeline framework with virtual data environments, column-level lineage, and state-aware scheduling.
 
-
-
-- **[Apache Hop](https://github.com)**  
-
+- **[Apache Hop](https://github.com/apache/hop)** [![GitHub stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
   Metadata-driven, visual open-source data orchestration and ETL platform featuring graphical workflow and pipeline designers with lifecycle management.
 
+### 🧩 Additional Open-Source Ecosystem Tools
 
-
-### Additional Strong Open-Source Options
-
-
-
-- **[OpenLineage](https://github.com)** and **[Marquez](https://github.com)** for capturing standardized cross-orchestrator dataset and column lineage across Airflow, Dagster, Spark, and dbt.
-
-- **[Celery](https://github.com)** and **[Hatchet](https://github.com)** for distributed task queues and high-throughput, low-latency background workflow execution.
-
-- **[Ofelia](https://github.com)** and **[Dkron](https://github.com)** for lightweight, fault-tolerant distributed cron job scheduling across Docker and cloud clusters.
-
-- **[Prometheus](https://github.com)** + **[Grafana](https://github.com)** for monitoring DAG run durations, task failure rates, worker queue depth, and SLA misses.
-
+- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** & **[Marquez](https://github.com/MarquezProject/marquez)** for capturing standardized cross-orchestrator dataset and column lineage across Airflow, Dagster, Spark, and dbt.
+- **[Celery](https://github.com/celery/celery)** for distributed Python task queues and background job execution.
+- **[Ofelia](https://github.com/mcuadros/ofelia)** & **[Dkron](https://github.com/distribworks/dkron)** for lightweight, fault-tolerant distributed cron job scheduling across Docker and cloud clusters.
+- **[Prometheus](https://github.com/prometheus/prometheus)** + **[Grafana](https://github.com/grafana/grafana)** for monitoring DAG run durations, task failure rates, worker queue depth, and SLA misses.
 - Many community **Airflow / Dagster / Kestra Kubernetes Helm Charts** with autoscaling workers (`KEDA` / `CeleryExecutor` / `KubernetesExecutor`).
-
-
 
 **Frameworks for building custom systems**: Combine **Dagster / Apache Airflow / Kestra** (core data DAG & asset orchestration), **Temporal** (durable stateful microservice & retry workflows), **dbt Core / SQLMesh** (in-warehouse SQL DAGs), **OpenLineage + Marquez** (end-to-end lineage), and **Grafana + Prometheus** (SLA observability) for a sovereign Data Workflow Orchestration stack.
 
+---
 
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
 
-4. Submit PR with a short explanation.
+---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Data-Workflow-Orchestration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Data-Workflow-Orchestration&type=date&legend=top-left)
 
-Star the repo if you find it useful!
+---
 
+## 💖 Support
 
+Thank you for exploring **Awesome Data Workflow Orchestration**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your data engineering & MLOps network
 
-## Disclaimer
+☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors — @ishandutta2007](https://github.com/sponsors/ishandutta2007)
 
+---
 
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.

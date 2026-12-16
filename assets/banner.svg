@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#131b3a"/>
+      <stop offset="100%" stop-color="#1b1440"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="160" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;940;1000" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated DAG Flow Lines (Background) -->
+  <g stroke="url(#accentGrad)" stroke-width="2" fill="none" opacity="0.35">
+    <path d="M 80 250 C 260 250, 320 70, 520 70 C 720 70, 780 250, 1120 250" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 80 90 C 300 90, 380 260, 600 260 C 820 260, 900 90, 1120 90" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Nodes (Background) -->
+  <g fill="#38bdf8" opacity="0.55">
+    <circle cx="140" cy="90" r="5">
+      <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="90" r="5">
+      <animate attributeName="r" values="5;8;5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="140" cy="250" r="5">
+      <animate attributeName="r" values="5;8;5" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="250" r="5">
+      <animate attributeName="r" values="4;7;4" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="138" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Data Workflow Orchestration
+    </text>
+    <rect x="380" y="156" width="440" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text x="600" y="196" font-size="19" font-weight="500" fill="#cbd5e1">
+      Curated Ecosystem of SaaS Platforms &amp; Open-Source DAG Orchestrators
+    </text>
+    <text x="600" y="232" font-size="14" font-weight="400" fill="#94a3b8">
+      DAG Schedulers • Asset-Centric Pipelines • Durable Workflows • ML/ETL Automation
+    </text>
+  </g>
+</svg>
